@@ -1,0 +1,15 @@
+{
+  "name": "com.mi-0698.tooldock_manager",
+  "version": "1.0.0",
+  "displayName": "ToolDock_Manager",
+  "description": "ツールのリストを作成し、そこから開けるように",
+  "unity": "2022.3",
+  "license": "MIT",
+  "author": {
+    "name": "mi00",
+    "url": "https://github.com/mi-0698"
+  },
+  "keywords": [],
+  "dependencies": {},
+  "vpmDependencies": {}
+}
